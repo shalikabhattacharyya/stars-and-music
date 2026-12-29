@@ -1,0 +1,7 @@
+What did I make: Downloaded TESS Sector 6 SPOC data for HD 42608 with lightkurve, removed NaNs, normalized, plotted the full 27 days and a one-day zoom. Full plot shows the mid-sector gap and flux around 1.0; the zoom shows fast regular pulsations within about ±0.5%. 
+    File: mission04_27_day.png
+    File: mission04_1_day.png
+
+What surprised me: The variations in the frequency were irregular, with the pattern drifting over the day. This is similar to the chord in Mission 2, meaning the star is pulsating at several frequencies at once.
+
+What go me stuck and how I got unstuck: .remove_nans().normalize() returned a new light curve instead of modifying the original, so min/max still printed raw counts. Fixed by assigning the result.

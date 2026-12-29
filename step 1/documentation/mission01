@@ -1,0 +1,19 @@
+12/25
+
+What did I make: - A 2 second 440 Hz sine tone from a numpy array and a plot of its first 10 ms showing 4.4 cycles
+    File: mission01_sine.png
+
+What surprised me: I was expecting the sine wave to sound like it modulates, rather than being a flat drone. It oscillates too fast for the ear to follow individual swings of pressure, so the rate is heard as one steady pitch.
+
+What got me stuck and how I got unstuck:
+    1. Powershell blocked the venv activate script, so i fixed with Set-ExecutionPolicy RemoteSigned -Scope CurrentUser.
+    
+    2. Even after installing numpy, because pip and the notebook kernel were pointing at different pythons, it was yielding an error. I fixed it by installing with %pip inside the notebook and restarting the kernel
+        ModuleNotFoundError: No module named 'numpy'
+
+    3. A trailing comma was left in a constant, causing a type error
+        TypeError: unsupported operand type(s) for /: 'int' and 'tuple'
+        
+    4. Python does not perform distribution, so 2(np.pi) will fail at runtime. Fixed by changing it to 2 * np.pi
+        TypeError: 'int' object is not callable
+

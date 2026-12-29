@@ -1,0 +1,8 @@
+What did I make: A C-major chord from three sine waves, its FFT power spectrum showing peaks at 261.5, 329.5, 392.0 Hz, and two expirements proving a 0.1 s chord gives peaks that are about 10 Hz wide and a 1000 Hz tone fols to 500Hz.
+    File: mission02_chord_spectrum.png
+
+What surprised me: A 1000 Hz tone becomes 500 Hz just from sampling too slowly
+
+What got me stuck and how I got unstuck:
+    1. I was unaware that np.zeros() takes the length as an argument, so creating a no arguments np.zeros() resulted in a TypeError
+        TypeError: zeros() missing required argument 'shape' (pos 0)

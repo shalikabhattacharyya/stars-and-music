@@ -1,0 +1,6 @@
+What did I make: A Lomb-Scargle periodogram of HD 46208 up to 100 cycles/day, pulled the five strongest peaks (53.78, 50.38, 46.68, 43.26, 53.93). Tallest clusted around 50 c/d as predicted.
+    File: mission05_periodogram.png
+
+What surprised me: The four strongest peaks are evenly spaced about 3.5 c/d apart, which is the regular pattern the Bedding 2020 paper found in these stars
+
+What got me stuck: The first pass gave three "peaks" at 53.8, 53.8, 53.7, which was actually one broad peak with small bumps on top. Fixed by passing distance as an argument in find_peaks so that accepted peaks had to be at least 0.1 c/d apart
