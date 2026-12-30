@@ -1,3 +1,5 @@
+12/29
+
 What did I make: Downloaded TESS Sector 6 SPOC data for HD 42608 with lightkurve, removed NaNs, normalized, plotted the full 27 days and a one-day zoom. Full plot shows the mid-sector gap and flux around 1.0; the zoom shows fast regular pulsations within about ±0.5%. 
     File: mission04_27_day.png
     File: mission04_1_day.png

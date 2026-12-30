@@ -1,3 +1,5 @@
+12/27
+
 What did I make: A Fourier detector, and a function (power_at) which multiples the signal by a cosine and a sine at a certain frequency, sums each, and returns the squared sums added. Ran it over 0-600 Hz in 0.5 Hz steps on a 0.5 s C-major chord. Peaks at 261.5, 329.5, 392.0, matching the FFT.
     File: mission03_handmade_spectrum.png
 

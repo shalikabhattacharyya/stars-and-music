@@ -1,0 +1,11 @@
+12/30
+
+What did I make: The HD 42608 light curve interpolated onto an even 120-second grid (15,676 points), centered on zero, scaled ±1, and played back sped up by 2^19 at 4,369 samples/s, about 3.6s long. Produced a tone around 303 Hz. 
+    File: mission06_hd42608.wav
+
+What surprised me: The beating sound produced is the same uneveness seen in mission 4's one-day zoom. Speading up the data 2^19 times makes each pulsation become an audible tone.
+
+What got me stuck and how I got unstuck:
+    - I had passed (2**19 / 120) as an argument for wavfile.write and Audio, but it is a float and both of them expected an integer. Fixed by type casting as an integer.
+        error: required argument is not an integer
+    - To produce the Audio, that must be the last line, otherwise it will only save the file and will not display it.
