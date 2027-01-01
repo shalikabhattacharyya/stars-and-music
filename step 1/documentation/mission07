@@ -1,3 +1,5 @@
+12/30
+
 What did I make: A function that returns the nearest semitone with octave and the cents offset. Ran it on the five star frequency peaks sped up by 2^19: 53.78 c/d -> E4 (-17 cents), 50.38 c/d -> D#4 (-30 cents), 46.68 c/d -> C#4 (+38 cents), 43.26 -> C4 (6 cents), 53.93 -> E4 (-12 cents)
 
 What surprised me: The five notes of the star are C, C#, D#, E, E which are all within a major third, making the sound produced in Mission 6 sound closer to a buzz than a clear chord.

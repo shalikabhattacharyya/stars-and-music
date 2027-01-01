@@ -1,0 +1,10 @@
+1/1
+
+What did I make: Loaded GW150914_L1_whitenbp.wav from GWOSC (4096 Hz, 16384 samples, mono, 4 s), played it, and made spectrograms from 20 to 400 Hz with NFFT = 1024, 256, and 128. At 1024 the chirp was a flat vertical bar at 2.0 s; at 256 and 128 it resolved into an upward curve from about 60 Hz at 1.93 s to about 250 Hz at 1.98 s, then cut off at the merger. Kept the 128 version.
+    Files: mission08_specgram_1024.png, mission08_specgram_256.png, mission08_specgram_128.png
+
+What surprised me: The whole signal is under a tenth of a second and I could not hear it in the audio, but it is obvious in the spectrogram once the slice length is short enough. It would have sounded like a clear chirp, if audible.
+
+What got me stuck and how I got unstuck:
+    - Tried path.read() instead of wavfile.read(path). wavfile.read is a function that takes the path as an argument, not a method on the string. 
+        AttributeError: 'str' object has no attribute 'read'
